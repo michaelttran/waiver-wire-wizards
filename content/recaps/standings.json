@@ -1,124 +1,124 @@
 {
-  "afterWeek": 11,
+  "afterWeek": 12,
   "rows": [
     {
       "sleeperUserId": "1152074036600696832",
       "name": "WRong Strategy",
-      "wins": 8,
+      "wins": 9,
       "losses": 3,
-      "points": 1295.12,
-      "allPlayWins": 86,
-      "allPlayLosses": 35,
+      "points": 1432.42,
+      "allPlayWins": 96,
+      "allPlayLosses": 36,
       "playoffOdds": 100.0
+    },
+    {
+      "sleeperUserId": "1395903900279635968",
+      "name": "La PortaPurdy",
+      "wins": 8,
+      "losses": 4,
+      "points": 1444.72,
+      "allPlayWins": 91,
+      "allPlayLosses": 41,
+      "playoffOdds": 99.8
+    },
+    {
+      "sleeperUserId": "1398484717900161024",
+      "name": "Melatonin",
+      "wins": 8,
+      "losses": 4,
+      "points": 1280.42,
+      "allPlayWins": 63,
+      "allPlayLosses": 69,
+      "playoffOdds": 84.9
     },
     {
       "sleeperUserId": "1395964563689586688",
       "name": "Gibby Goo",
       "wins": 7,
-      "losses": 4,
-      "points": 1266.64,
-      "allPlayWins": 75,
-      "allPlayLosses": 46,
-      "playoffOdds": 93.4
+      "losses": 5,
+      "points": 1399.0,
+      "allPlayWins": 84,
+      "allPlayLosses": 48,
+      "playoffOdds": 90.4
     },
     {
-      "sleeperUserId": "1395903900279635968",
-      "name": "La PortaPurdy",
+      "sleeperUserId": "739908012164128768",
+      "name": "BIJAN MUSTARD",
       "wins": 7,
-      "losses": 4,
-      "points": 1263.92,
-      "allPlayWins": 80,
-      "allPlayLosses": 41,
-      "playoffOdds": 89.8
+      "losses": 5,
+      "points": 1378.2,
+      "allPlayWins": 86,
+      "allPlayLosses": 46,
+      "playoffOdds": 81.7
+    },
+    {
+      "sleeperUserId": "1001617961007874048",
+      "name": "RBrong Strategy",
+      "wins": 7,
+      "losses": 5,
+      "points": 1333.74,
+      "allPlayWins": 73,
+      "allPlayLosses": 59,
+      "playoffOdds": 81.7
     },
     {
       "sleeperUserId": "1399172448351477760",
       "name": "Team anewbie",
       "wins": 7,
-      "losses": 4,
-      "points": 1177.06,
+      "losses": 5,
+      "points": 1252.3,
       "allPlayWins": 59,
-      "allPlayLosses": 62,
-      "playoffOdds": 82.8
-    },
-    {
-      "sleeperUserId": "1398484717900161024",
-      "name": "Melatonin",
-      "wins": 7,
-      "losses": 4,
-      "points": 1155.58,
-      "allPlayWins": 56,
-      "allPlayLosses": 65,
-      "playoffOdds": 59.5
-    },
-    {
-      "sleeperUserId": "739908012164128768",
-      "name": "BIJAN MUSTARD",
-      "wins": 6,
-      "losses": 5,
-      "points": 1282.16,
-      "allPlayWins": 81,
-      "allPlayLosses": 40,
-      "playoffOdds": 71.8
-    },
-    {
-      "sleeperUserId": "1001617961007874048",
-      "name": "RBrong Strategy",
-      "wins": 6,
-      "losses": 5,
-      "points": 1207.52,
-      "allPlayWins": 65,
-      "allPlayLosses": 56,
-      "playoffOdds": 57.2
+      "allPlayLosses": 73,
+      "playoffOdds": 45.6
     },
     {
       "sleeperUserId": "998325463934107648",
       "name": "Marvins Room - Drake",
       "wins": 6,
-      "losses": 5,
-      "points": 1178.4,
-      "allPlayWins": 61,
-      "allPlayLosses": 60,
-      "playoffOdds": 43.2
+      "losses": 6,
+      "points": 1265.82,
+      "allPlayWins": 64,
+      "allPlayLosses": 68,
+      "playoffOdds": 16.0
     },
     {
       "sleeperUserId": "1153020805836791808",
       "name": "Jettas Gonna Jet",
       "wins": 5,
-      "losses": 6,
-      "points": 1089.02,
-      "allPlayWins": 47,
-      "allPlayLosses": 74,
-      "playoffOdds": 2.4
+      "losses": 7,
+      "points": 1180.96,
+      "allPlayWins": 51,
+      "allPlayLosses": 81,
+      "playoffOdds": 0.0
     },
     {
       "sleeperUserId": "1393813485720190976",
       "name": "I’m Sorry Ms. Jaxon",
       "wins": 4,
-      "losses": 7,
-      "points": 1095.5,
-      "allPlayWins": 43,
-      "allPlayLosses": 78,
+      "losses": 8,
+      "points": 1212.7,
+      "allPlayWins": 49,
+      "allPlayLosses": 83,
       "playoffOdds": 0.0
     },
     {
       "sleeperUserId": "1395902621021147136",
       "name": "Team annguy",
-      "wins": 2,
+      "wins": 3,
       "losses": 9,
-      "points": 945.96,
-      "allPlayWins": 31,
-      "allPlayLosses": 90,
+      "points": 1021.92,
+      "allPlayWins": 32,
+      "allPlayLosses": 100,
       "playoffOdds": 0.0
     },
     {
       "sleeperUserId": "1132197504956641280",
       "name": "Class Clown",
       "wins": 1,
-      "losses": 10,
-      "points": 1071.8,
-      "allPlayWins": 42,
-      "allPlayLosses": 79,
+      "losses": 11,
+      "points": 1151.34,
+      "allPlayWins": 44,
+      "allPlayLosses": 88,
       "playoffOdds": 0.0
     }
   ]
